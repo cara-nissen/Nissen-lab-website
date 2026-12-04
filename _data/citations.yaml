@@ -30,21 +30,6 @@
   orcid: 0000-0001-5804-3191
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.22541/essoar.15006783/v1
-  title: 'Diagnosing the influence of Southern Ocean storms on air-sea carbon dioxide
-    flux from synthetic floats: A modeling study'
-  authors:
-  - Katy M. Christensen
-  - Nicole Suzanne Lovenduski
-  - LeAnn Marie Conlon
-  - Mathew E Maltrud
-  - Cara Nissen
-  publisher: Wiley
-  date: '2026-07-30'
-  link: https://doi.org/hcc65j
-  orcid: 0000-0001-5804-3191
-  plugin: sources.py
-  file: sources.yaml
 - id: doi:10.1038/s41558-026-02561-9
   title: Emergent climate change signals within Antarctic sea ice and associated ecosystems
   authors:
@@ -718,62 +703,3 @@
   orcid: 0000-0001-5804-3191
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.67382/nczr5212
-  title: Antarctica InSync Scientific Theme 1 - Southern Ocean physical and biogeochemical
-    cycles in a changing climate
-  authors:
-  - "Jean-Baptiste Sall\xE9e"
-  - Sebastiaan Swart
-  - Elisa Carli
-  - Elise Droste
-  - "L\xE9a Olivier"
-  - David Amblas
-  - Pasquale Castagno
-  - Allison Cusick
-  - Bruno Delille
-  - Dolores Deregibus
-  - Marcel du Plessis
-  - Antonino Ferola
-  - Christel Hassler
-  - Tore Hattermann
-  - Alexander Haumann
-  - Laura Herraiz-Borreguero
-  - Daisuke Hirano
-  - "Juan H\xF6fer"
-  - "Ma\u0142gorzata Krzemi\u0144ska"
-  - "Ricardo Le\xF3n"
-  - Pedro J. Llanillo
-  - Charlotte Maistriau
-  - Torge Martin
-  - Nicolas Mayot
-  - Andrew Meijers
-  - Mireia Mestre
-  - Nicolas Metzl
-  - Amelie Meyer
-  - Rob Middag
-  - Kohei Mizobata
-  - Cara Nissen
-  - Estrella Olmedo
-  - P. P. Panda
-  - Keyhong Park
-  - Lavinia Patara
-  - Luciano Pezzi
-  - Channing Prend
-  - Prabhakaran Sabu
-  - Richard Sanders
-  - Steven Siems
-  - Alessandro Silvano
-  - Inga Smith
-  - Craig Stevens
-  - Adrienne Sutton
-  - Lynne Talley
-  - Andrew Thompson
-  - Sarat Chandra Tripathy
-  - Julia Uitz
-  - Roger Urgeles
-  - Kathrin Wuttig
-  publisher: Antarctica InSync Science Plan
-  date: '2026-07-15'
-  link: https://doi.org/hcc6zz
-  plugin: sources.py
-  file: sources.yaml
