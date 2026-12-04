@@ -1,7 +1,7 @@
 ---
 name: Tanya Marshall (as of February 2027)
 image: images/photo.jpg
-role: postdoc (MSCA fellow)
+role: postdoc
 affiliation: University of Amsterdam
 links:
   email: t.a.marshall@uva.nl
@@ -9,3 +9,4 @@ links:
 ---
 
 Some text.
+MSCA fellow
