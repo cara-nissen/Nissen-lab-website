@@ -13,7 +13,5 @@ If you are a talented early career researcher, who has recently completed their 
 
 If you are a student at the University of Amsterdam (or another University in the Netherlands) and interested in doing a Bachelor or Master project on marine ecosystem dynamics and biogeochemical cycling, which involves modeling and/or the analysis of large datasets, [contact the group leader](https://cara-nissen.github.io/Nissen-lab-website/contact/) at any time. The group will offer multiple projects each year.
 
-{% include section.html %}
-
 {% include section.html background="images/background.jpg" dark=true %}
 
