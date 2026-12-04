@@ -1,5 +1,20 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- id: doi:10.1029/2026GL125540
+  title: "Diagnosing the Influence of Southern Ocean Storms on Air\u2010Sea Carbon\
+    \ Dioxide Flux From Synthetic Floats: A Modeling Study"
+  authors:
+  - Katy M. Christensen
+  - Nicole S. Lovenduski
+  - LeAnn Conlon
+  - Mathew Maltrud
+  - Cara Nissen
+  publisher: Geophysical Research Letters
+  date: '2026-10-28'
+  link: https://doi.org/hcvrf7
+  orcid: 0000-0001-5804-3191
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.5194/egusphere-2026-4623
   title: "Quantifying the Southern Ocean pCO\n                  <sub>2</sub>\n   \
     \               sampling error with synthetic observations from an ocean model"
